@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "cpyvpn-gui"
+version = "1.0.0"
+description = "Checkpoint VPN için tkinter GUI — cpyvpn üzerine inşa edilmiştir"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "cpyvpn>=1.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+cpyvpn-gui = "cpyvpn_gui.__main__:main"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
